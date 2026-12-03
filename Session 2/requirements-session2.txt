@@ -1,0 +1,7 @@
+# Session 2 - NLP and Transformers
+transformers
+sentence-transformers
+torch
+gradio
+huggingface_hub
+python-dotenv
